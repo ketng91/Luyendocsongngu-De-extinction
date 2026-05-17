@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - De-extinction 
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Many extinct species – from passenger pigeons to woolly mammoths – may now be reclassified as “bodily, but not genetically, extinct”, since their DNA can still be recovered from fossil specimens up to 200,000 years old.</div>
+  <div class="vi">(Nhiều loài đã tuyệt chủng – từ chim bồ câu viễn khách đến voi ma mút lông xoăn – giờ đây có thể được phân loại lại là “tuyệt chủng về mặt cơ thể, nhưng chưa tuyệt chủng về mặt di truyền”, vì ADN của chúng vẫn có thể được phục hồi từ các mẫu hóa thạch có niên đại lên tới 200.000 năm.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Developments in genetic technology may one day help bring such animals back to life.</div>
+  <div class="vi">(Những tiến bộ trong công nghệ di truyền có thể một ngày nào đó giúp đưa những loài động vật như vậy trở lại sự sống.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Only species whose DNA is too old to recover, such as dinosaurs, should be regarded as truly extinct.</div>
+  <div class="vi">(Chỉ những loài có ADN quá cổ để phục hồi, chẳng hạn như khủng long, mới nên được xem là tuyệt chủng hoàn toàn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The attempt to bring vanished creatures back to life will be expensive, technically difficult, and time-consuming, with no guarantee of success, so what makes it worthwhile?</div>
+  <div class="vi">(Nỗ lực đưa các sinh vật đã biến mất trở lại sự sống sẽ tốn kém, khó khăn về mặt kỹ thuật và mất nhiều thời gian, đồng thời không có gì đảm bảo thành công, vậy điều gì khiến nó đáng để thực hiện?)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">That something as final as extinction might be reversed, so that mammoths and passenger pigeons could be seen alive again, evokes the awe and wonder that drive all conservation at its deepest level.</div>
+  <div class="vi">(Việc một điều tưởng chừng tuyệt đối như sự tuyệt chủng có thể bị đảo ngược, để voi ma mút và chim bồ câu viễn khách có thể được nhìn thấy sống lại, gợi lên cảm giác kinh ngạc và thán phục – những điều thúc đẩy công cuộc bảo tồn ở cấp độ sâu sắc nhất.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Furthermore, the same logic underlying initiatives to protect endangered species applies to de-extinction plans: to restore and preserve biodiversity, advance scientific knowledge, and undo previous destruction.</div>
+  <div class="vi">(Hơn nữa, logic làm nền tảng cho các sáng kiến bảo vệ loài nguy cấp cũng áp dụng cho các kế hoạch “hồi sinh tuyệt chủng”: nhằm khôi phục và bảo tồn đa dạng sinh học, thúc đẩy kiến thức khoa học và khắc phục những tổn hại trước đây.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In this sense, resurrected species could become beacons of hope.</div>
+  <div class="vi">(Theo nghĩa này, các loài được hồi sinh có thể trở thành những “ngọn hải đăng của hy vọng”.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">While close examination of extinct species’ genomes can speak volumes about what made them vulnerable in the first place, living specimens would reveal even more.</div>
+  <div class="vi">(Mặc dù việc nghiên cứu kỹ bộ gen của các loài tuyệt chủng có thể cho thấy rất nhiều điều về nguyên nhân khiến chúng dễ bị tổn thương ngay từ đầu, các cá thể sống sẽ tiết lộ còn nhiều hơn thế.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">De-extinction techniques would also be directly applicable to critically endangered species, helping restore their genetic diversity.</div>
+  <div class="vi">(Các kỹ thuật hồi sinh tuyệt chủng cũng có thể được áp dụng trực tiếp cho những loài cực kỳ nguy cấp, giúp phục hồi sự đa dạng di truyền của chúng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Lastly, as some extinct species once played vital roles in their ecosystems, bringing them back could also revive ecological richness and inspire wider conservation.</div>
+  <div class="vi">(Cuối cùng, vì một số loài đã tuyệt chủng từng đóng vai trò quan trọng trong hệ sinh thái của chúng, việc đưa chúng trở lại cũng có thể khôi phục sự phong phú sinh thái và truyền cảm hứng cho các hoạt động bảo tồn rộng lớn hơn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">If de-extinction succeeds, today’s young people will have a chance to experience the return of some remarkable creatures in their lifetime – an experience that may define their generation’s attitude to the natural world and conservation.</div>
+  <div class="vi">(Nếu việc hồi sinh tuyệt chủng thành công, giới trẻ ngày nay sẽ có cơ hội chứng kiến sự trở lại của những sinh vật phi thường ngay trong cuộc đời mình – một trải nghiệm có thể định hình thái độ của cả thế hệ họ đối với thiên nhiên và công cuộc bảo tồn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Given the number of species that have died out over the last 10,000 years due to manmade destruction, some resurrection and a measure of redemption are in order.</div>
+  <div class="vi">(Xét đến số lượng loài đã biến mất trong suốt 10.000 năm qua do sự tàn phá của con người, việc hồi sinh một số loài và phần nào chuộc lại lỗi lầm là điều cần thiết.)</div>
+</div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
